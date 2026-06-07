@@ -5,7 +5,7 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://mongodb.com/atlas)
 [![Passport](https://img.shields.io/badge/Passport.js-Google_OAuth-34E27A?style=flat-square)](http://www.passportjs.org)
 
-[**Live Demo →**](https://your-app.vercel.app) &nbsp;|&nbsp; [**API Docs →**](https://your-api.onrender.com/api-docs)
+[**Live Demo →**](https://auth-system-zeta-ten.vercel.app) &nbsp;|&nbsp; [**API Docs →**](https://auth-system-p82f.onrender.com/api-docs)
 
 A production-ready authentication system with JWT access/refresh tokens, Google OAuth, and secure password reset.
 
@@ -27,35 +27,35 @@ A production-ready authentication system with JWT access/refresh tokens, Google 
 
 ## 🛠 Tech Stack
 
-| Layer | Technology |
-|---|---|
-| **Backend** | Node.js, Express.js |
-| **Auth** | JWT, bcryptjs, Passport.js |
-| **OAuth** | Google OAuth 2.0 |
-| **Database** | MongoDB Atlas, Mongoose |
-| **Email** | Nodemailer (Gmail SMTP) |
-| **Uploads** | Cloudinary |
-| **Docs** | Swagger UI (swagger-jsdoc) |
-| **Frontend** | React 18, Tailwind CSS |
+| Layer        | Technology                 |
+| ------------ | -------------------------- |
+| **Backend**  | Node.js, Express.js        |
+| **Auth**     | JWT, bcryptjs, Passport.js |
+| **OAuth**    | Google OAuth 2.0           |
+| **Database** | MongoDB Atlas, Mongoose    |
+| **Email**    | Nodemailer (Gmail SMTP)    |
+| **Uploads**  | Cloudinary                 |
+| **Docs**     | Swagger UI (swagger-jsdoc) |
+| **Frontend** | React 18, Tailwind CSS     |
 
 ---
 
 ## 📡 API Reference
 
-| Method | Endpoint | Auth | Description |
-|---|---|---|---|
-| POST | `/api/auth/register` | — | Register new user |
-| POST | `/api/auth/login` | — | Login, get access token + refresh cookie |
-| POST | `/api/auth/refresh` | Cookie | Rotate refresh token, get new access token |
-| POST | `/api/auth/logout` | ✅ | Revoke all refresh tokens |
-| GET | `/api/auth/me` | ✅ | Get current user |
-| PUT | `/api/auth/me` | ✅ | Update name |
-| PUT | `/api/auth/avatar` | ✅ | Upload avatar |
-| PUT | `/api/auth/change-password` | ✅ | Change password |
-| POST | `/api/auth/forgot-password` | — | Send reset email |
-| POST | `/api/auth/reset-password/:token` | — | Reset password |
-| GET | `/api/auth/google` | — | Start Google OAuth |
-| GET | `/api/auth/google/callback` | — | Google OAuth callback |
+| Method | Endpoint                          | Auth   | Description                                |
+| ------ | --------------------------------- | ------ | ------------------------------------------ |
+| POST   | `/api/auth/register`              | —      | Register new user                          |
+| POST   | `/api/auth/login`                 | —      | Login, get access token + refresh cookie   |
+| POST   | `/api/auth/refresh`               | Cookie | Rotate refresh token, get new access token |
+| POST   | `/api/auth/logout`                | ✅     | Revoke all refresh tokens                  |
+| GET    | `/api/auth/me`                    | ✅     | Get current user                           |
+| PUT    | `/api/auth/me`                    | ✅     | Update name                                |
+| PUT    | `/api/auth/avatar`                | ✅     | Upload avatar                              |
+| PUT    | `/api/auth/change-password`       | ✅     | Change password                            |
+| POST   | `/api/auth/forgot-password`       | —      | Send reset email                           |
+| POST   | `/api/auth/reset-password/:token` | —      | Reset password                             |
+| GET    | `/api/auth/google`                | —      | Start Google OAuth                         |
+| GET    | `/api/auth/google/callback`       | —      | Google OAuth callback                      |
 
 Full interactive docs at **`/api-docs`**.
 
